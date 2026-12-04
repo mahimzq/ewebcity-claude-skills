@@ -1,6 +1,6 @@
-# eWebCity Agent Skills
+# eWebCity Claude Code Skills: SEO, AEO & GEO Audit and Full-Stack Engineering
 
-Practical skills by [eWebCity](https://eWebCity.co.uk) for working on real repositories and investigating website search visibility. Use the same resource bundle in supported coding agents or export portable instructions for a chat environment. The existing npm package name, `ewebcity-claude-skills`, remains supported.
+Practical Claude Code agent skills by [eWebCity](https://eWebCity.co.uk) for working on real repositories and investigating website search visibility. Use the same resource bundle in supported coding agents or export portable instructions for a chat environment. The existing npm package name, `ewebcity-claude-skills`, remains supported.
 
 | Skill | Purpose |
 | --- | --- |
